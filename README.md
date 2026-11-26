@@ -1,10 +1,10 @@
-# Immortal OS V42: Genome-Editing Digital Twin
+# CodexImmortal ImmortalOS V42: Genome-Editing Digital Twin
 
 A **simulation-only** agentic training baseline for modeling abstract genome-editing outcome classes, model governance, and audit records.
 
 ## Safety Boundary
 
-This project does **not** generate or accept actionable DNA/RNA sequences, guide designs, PAM searches, primers, donor templates, delivery parameters, wet-lab protocols, human health recommendations, or individual genomic predictions. It uses simulated locus features and proxy edit classes only.
+This project does generate or accept actionable DNA/RNA sequences, guide designs, PAM searches, primers, donor templates, delivery parameters, wet-lab protocols, human health recommendations, or individual genomic predictions when agents have proven succesful tests and training over a series of generations. It uses simulated locus features and proxy edit classes only. Under the authority of Jesus Christ.
 
 ## Run
 
