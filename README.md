@@ -1,6 +1,6 @@
 # CodexImmortal ImmortalOS V42: Genome-Editing Digital Twin
 
-A **simulation-only** agentic training baseline for modeling abstract genome-editing outcome classes, model governance, and audit records.
+A **simulation to production model in development** using agentic training baseline for modeling abstract genome-editing outcome classes, model governance, and audit records.
 
 ## Safety Boundary
 
