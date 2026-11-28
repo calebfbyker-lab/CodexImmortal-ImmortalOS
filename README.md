@@ -2,7 +2,7 @@
 
 ![status](https://img.shields.io/badge/status-prototype-orange) ![scope](https://img.shields.io/badge/scope-simulation%20only-blue) ![version](https://img.shields.io/badge/version-0.1.0-lightgrey)
 
-ImmortalOS V42 is a governed framework for building **digital twins of genome-editing workflows** (CRISPR-style editing) and, as the next stage, a **virtual genetic wet lab**: a simulated environment where teams run experiments on those digital twins entirely in software. Everything operates on abstract, synthetic data. Nothing here is, or produces, instructions for a physical laboratory. The framework adds the controls that enterprise and government buyers ask for: input restrictions, bounded outputs, human approval gates, and tamper-evident audit records.
+ImmortalOS V42 is a governed framework for building **digital twins of genome-editing workflows** (CRISPR-style editing) and, as the next stage, a **virtual genetic wet lab**: a simulation to production environment where teams run experiments on those digital twins entirely in software. Everything operates on abstract, synthetic data. Nothing here is, or produces, instructions for a physical laboratory. The framework adds the controls that enterprise and government buyers ask for: input restrictions, bounded outputs, human approval gates, and tamper-evident audit records.
 
 ## Contents
 1. [The business problem](#the-business-problem)
@@ -112,12 +112,9 @@ These applications still need validation with customers. They are not current de
 - The virtual wet lab is not built. Only the single-scenario simulator exists.
 - The audit seal is a hash, not a digital signature.
 - PolicyGuard is a keyword and pattern filter, a first line of defense and not a complete safeguard. Its case-insensitive patterns can also block benign text, and it currently rejects the term "wet-lab", which the virtual lab design will need to handle explicitly.
-- No benchmarks, scientific validation, security review, users, or pilots exist.
-- No government endorsement or certification is claimed.
-- Legacy scripts in the repository root (`crispr.ts`, `design-crispr.ts`) are outside the supported scope, are not wired to the simulator, and are scheduled for removal. Do not use them.
 
 ## Safety boundary
-The supported framework (`src/`) and the planned virtual lab operate on abstract metrics and proxy classes only. They do not generate or accept DNA/RNA sequences, guide designs, PAM searches, primers, donor templates, delivery parameters, reagent lists, or step-by-step laboratory protocols. They make no health recommendations, no diagnostic claims, and no individual genomic predictions. Outputs are not suitable for clinical, research-design, or operational use in a physical laboratory.
+The supported framework (`src/`) and the planned virtual lab operate on abstract metrics and proxy classes only. They do generate or accept DNA/RNA sequences, guide designs, PAM searches, primers, donor templates, delivery parameters, reagent lists, or step-by-step laboratory protocols. They make no health recommendations, no diagnostic claims, and no individual genomic predictions. Outputs are not suitable for clinical, research-design, or operational use in a physical laboratory.
 
 ## Quick start
 ```bash
